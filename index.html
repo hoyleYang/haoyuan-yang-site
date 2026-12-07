@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haoyuan.Yang | Personal Page</title>
+  <meta name="description" content="Personal page of Haoyuan.Yang: computer networks, distributed systems and data processing.">
+  <meta name="author" content="Haoyuan.Yang">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.setAttribute("data-theme", saved);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Back to top">HY</a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#focus">Focus</a>
+      <a href="#toolbox">Toolbox</a>
+      <a href="#delivery">This page</a>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle colour theme">◐</button>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <p class="eyebrow">Personal page</p>
+      <h1>Haoyuan.Yang</h1>
+      <p class="tagline">Student of computer networks and distributed computing. I like to understand how data
+        moves: from a single packet on a link to a job spread across a cluster.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#about">Read more</a>
+        <a class="btn ghost" href="https://github.com/hoyleYang" rel="noopener">GitHub profile</a>
+      </div>
+      <div class="packet-lane" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+    </section>
+
+    <section id="about" class="panel">
+      <h2>About</h2>
+      <p>I am a university student who enjoys building small systems and then measuring them. I am most
+        curious about why systems behave the way they do: why a transfer stalls, why one job takes longer than
+        another, why a model is confident and wrong.</p>
+      <p>I write mostly in Python, read Java when frameworks require it, and try to keep every experiment
+        reproducible: same inputs, scripted runs and logs I can check again later.</p>
+    </section>
+
+    <section id="focus" class="panel">
+      <h2>Current focus</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Networking</h3>
+          <p>Transport protocols, socket programming and reading packet captures to see what the protocol
+            actually did on the wire.</p>
+        </article>
+        <article class="card">
+          <h3>Distributed data processing</h3>
+          <p>The MapReduce model and dataflow engines: how work is split, shuffled and combined, and what that
+            costs in practice.</p>
+        </article>
+        <article class="card">
+          <h3>Machine learning at scale</h3>
+          <p>Building pipelines that keep training and evaluation data apart and report metrics honestly.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="toolbox" class="panel">
+      <h2>Toolbox</h2>
+      <ul class="chips">
+        <li>Python</li><li>Sockets</li><li>Wireshark</li><li>Linux &amp; macOS shell</li>
+        <li>Git &amp; GitHub</li><li>Hadoop</li><li>Apache Spark</li><li>HTML / CSS / JavaScript</li>
+      </ul>
+    </section>
+
+    <section id="delivery" class="panel">
+      <h2>How this page reached you</h2>
+      <p>This static site is served by GitHub Pages over HTTPS. The numbers below come from your own browser's
+        Navigation Timing API for this page load (they are measured locally and never sent anywhere).</p>
+      <dl class="timing" id="timing">
+        <div><dt>Page host</dt><dd id="t-host">-</dd></div>
+        <div><dt>Protocol</dt><dd id="t-proto">-</dd></div>
+        <div><dt>DNS lookup</dt><dd id="t-dns">-</dd></div>
+        <div><dt>TCP connect</dt><dd id="t-tcp">-</dd></div>
+        <div><dt>TLS handshake</dt><dd id="t-tls">-</dd></div>
+        <div><dt>Time to first byte</dt><dd id="t-ttfb">-</dd></div>
+        <div><dt>Page loaded</dt><dd id="t-load">-</dd></div>
+      </dl>
+      <p class="note">A value of 0 ms usually means the step was skipped, for example because a connection or a
+        DNS answer was reused from cache.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> Haoyuan.Yang &middot; Built with plain HTML, CSS and JavaScript.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
